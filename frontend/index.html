@@ -1,0 +1,455 @@
+<!doctype html>
+
+<html class="light" lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ZéroGaspi - Home</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#d9dbd3",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#002114",
+              "secondary-fixed-dim": "#75daa8",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1a1c18",
+              "outline-variant": "#c1c8c2",
+              "on-tertiary-container": "#84b095",
+              "on-secondary-container": "#00734d",
+              "on-primary-container": "#86af99",
+              "tertiary-container": "#1a432e",
+              "on-secondary-fixed-variant": "#005235",
+              "surface-container-low": "#f3f4ec",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e2e3db",
+              "secondary-fixed": "#92f7c3",
+              "surface-bright": "#f9faf2",
+              "primary-container": "#1b4332",
+              "inverse-on-surface": "#f0f1e9",
+              "on-tertiary-fixed": "#002112",
+              "tertiary-fixed": "#c0edd0",
+              primary: "#012d1d",
+              outline: "#717973",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#a5d0b9",
+              "on-background": "#1a1c18",
+              "secondary-container": "#92f7c3",
+              "surface-container": "#edefe7",
+              "on-tertiary-fixed-variant": "#264f39",
+              error: "#ba1a1a",
+              "primary-fixed": "#c1ecd4",
+              "surface-container-high": "#e8e9e1",
+              secondary: "#006c48",
+              "on-error": "#ffffff",
+              "surface-variant": "#e2e3db",
+              tertiary: "#002d1a",
+              surface: "#f9faf2",
+              background: "#f9faf2",
+              "surface-tint": "#3f6653",
+              "on-tertiary": "#ffffff",
+              "on-secondary-fixed": "#002113",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#414844",
+              "inverse-surface": "#2f312c",
+              "primary-fixed-dim": "#a5d0b9",
+              "on-primary-fixed-variant": "#274e3d",
+              "tertiary-fixed-dim": "#a4d1b4",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              sm: "12px",
+              md: "24px",
+              lg: "40px",
+              xl: "64px",
+              xs: "4px",
+              "container-padding": "24px",
+              base: "8px",
+              gutter: "16px",
+            },
+            fontFamily: {
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-sm": ["Plus Jakarta Sans"],
+              "headline-lg": ["Plus Jakarta Sans"],
+              "label-md": ["Plus Jakarta Sans"],
+              "body-md": ["Plus Jakarta Sans"],
+              "headline-md": ["Plus Jakarta Sans"],
+              "label-sm": ["Plus Jakarta Sans"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-sm": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+              "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }],
+              "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "600" }],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "700" }],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        -webkit-tap-highlight-color: transparent;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background text-on-background font-body-md antialiased pb-24 md:pb-0">
+    <!-- TopAppBar -->
+    <header class="w-full top-0 sticky bg-surface shadow-sm z-50">
+      <div class="flex justify-between items-center px-container-padding h-16 w-full z-50">
+        <button aria-label="Menu" class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+          <span class="material-symbols-outlined" data-icon="eco">eco</span>
+        </button>
+        <h1 class="font-headline-md text-headline-md font-bold text-primary">ZéroGaspi</h1>
+        <button
+          aria-label="Shopping Cart"
+          class="text-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform"
+        >
+          <span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+        </button>
+      </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-container-padding pb-xl">
+      <!-- Hero Section -->
+      <section class="mt-lg mb-xl">
+        <div
+          class="bg-surface-container-low rounded-[24px] p-lg flex flex-col items-center text-center shadow-[0_4px_12px_rgba(27,67,50,0.04)] relative overflow-hidden"
+        >
+          <div
+            class="absolute top-0 right-0 w-64 h-64 bg-primary-container rounded-full blur-3xl opacity-20 -mr-16 -mt-16 pointer-events-none"
+          ></div>
+          <div
+            class="absolute bottom-0 left-0 w-48 h-48 bg-secondary-container rounded-full blur-3xl opacity-20 -ml-12 -mb-12 pointer-events-none"
+          ></div>
+          <h2 class="font-headline-lg text-headline-lg text-primary mb-md relative z-10 max-w-2xl">
+            Moins de gaspillage, plus d'économies.
+          </h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl relative z-10">
+            Récupérez les invendus de vos commerçants locaux à prix mini.
+          </p>
+          <button
+            class="mt-lg bg-primary text-on-primary font-label-md text-label-md px-lg py-sm rounded-full shadow-[0_4px_12px_rgba(27,67,50,0.12)] hover:bg-surface-tint transition-colors active:scale-95"
+          >
+            Explorer
+          </button>
+        </div>
+      </section>
+
+      <!-- Merchant Dashboard Section -->
+      <section class="mb-xl">
+        <div class="bg-surface-container-low rounded-[24px] p-lg shadow-[0_4px_12px_rgba(27,67,50,0.04)]">
+          <div class="flex flex-col gap-md md:flex-row md:items-center md:justify-between mb-lg">
+            <div>
+              <p class="font-label-md text-label-md uppercase tracking-[0.08em] text-secondary">Tableau de bord commerçant</p>
+              <h3 class="font-headline-lg text-headline-lg text-primary mt-xs">Bonjour, La Mie Artisanale</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant mt-xs">
+                Gérez vos paniers surprise, suivez les réservations et valorisez vos invendus.
+              </p>
+            </div>
+            <a
+              href="dashboard.html"
+              class="inline-flex items-center justify-center gap-xs rounded-full bg-primary px-lg py-sm text-on-primary font-label-md text-label-md shadow-[0_4px_12px_rgba(27,67,50,0.12)] hover:bg-surface-tint transition-colors active:scale-95"
+            >
+              <span class="material-symbols-outlined text-[18px]">add_circle</span>
+              Nouvelle offre
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md mb-lg">
+            <div class="rounded-[20px] bg-surface-container-lowest p-md shadow-sm">
+              <p class="font-label-sm text-label-sm uppercase text-on-surface-variant">Offres actives</p>
+              <p class="font-headline-md text-headline-md text-primary mt-xs">24</p>
+            </div>
+            <div class="rounded-[20px] bg-surface-container-lowest p-md shadow-sm">
+              <p class="font-label-sm text-label-sm uppercase text-on-surface-variant">Réservations</p>
+              <p class="font-headline-md text-headline-md text-primary mt-xs">18</p>
+            </div>
+            <div class="rounded-[20px] bg-surface-container-lowest p-md shadow-sm">
+              <p class="font-label-sm text-label-sm uppercase text-on-surface-variant">Kg sauvés</p>
+              <p class="font-headline-md text-headline-md text-primary mt-xs">96</p>
+            </div>
+            <div class="rounded-[20px] bg-surface-container-lowest p-md shadow-sm">
+              <p class="font-label-sm text-label-sm uppercase text-on-surface-variant">Taux de retrait</p>
+              <p class="font-headline-md text-headline-md text-primary mt-xs">82%</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 xl:grid-cols-[1.3fr_0.7fr] gap-md">
+            <div class="rounded-[20px] bg-surface-container-lowest p-md shadow-sm">
+              <div class="flex items-center justify-between mb-md">
+                <h4 class="font-headline-sm text-headline-sm text-on-surface">Offres récentes</h4>
+                <button class="text-secondary font-label-md text-label-md hover:opacity-80 transition-opacity">Voir tout</button>
+              </div>
+
+              <div class="space-y-md">
+                <div
+                  class="flex flex-col gap-sm rounded-[16px] border border-outline-variant/60 p-sm md:flex-row md:items-center md:justify-between"
+                >
+                  <div>
+                    <p class="font-headline-sm text-headline-sm text-on-surface">Panier de viennoiseries</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">12 unités • À retirer avant 20h</p>
+                  </div>
+                  <div class="flex items-center gap-sm">
+                    <span
+                      class="rounded-full bg-secondary-container px-sm py-xs text-on-secondary-container font-label-sm text-label-sm"
+                      >Actif</span
+                    >
+                    <button class="rounded-full bg-primary px-sm py-xs text-on-primary font-label-sm text-label-sm">Gérer</button>
+                  </div>
+                </div>
+
+                <div
+                  class="flex flex-col gap-sm rounded-[16px] border border-outline-variant/60 p-sm md:flex-row md:items-center md:justify-between"
+                >
+                  <div>
+                    <p class="font-headline-sm text-headline-sm text-on-surface">Caisse fruits & légumes</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">8 unités • 3 réservations</p>
+                  </div>
+                  <div class="flex items-center gap-sm">
+                    <span
+                      class="rounded-full bg-tertiary-fixed px-sm py-xs text-on-tertiary-fixed-variant font-label-sm text-label-sm"
+                      >En cours</span
+                    >
+                    <button class="rounded-full bg-primary px-sm py-xs text-on-primary font-label-sm text-label-sm">Gérer</button>
+                  </div>
+                </div>
+
+                <div
+                  class="flex flex-col gap-sm rounded-[16px] border border-outline-variant/60 p-sm md:flex-row md:items-center md:justify-between"
+                >
+                  <div>
+                    <p class="font-headline-sm text-headline-sm text-on-surface">Boîte fromages du jour</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">5 unités • Expire demain</p>
+                  </div>
+                  <div class="flex items-center gap-sm">
+                    <span class="rounded-full bg-error-container px-sm py-xs text-error font-label-sm text-label-sm">Urgent</span>
+                    <button class="rounded-full bg-primary px-sm py-xs text-on-primary font-label-sm text-label-sm">Gérer</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-md">
+              <div class="rounded-[20px] bg-surface-container-lowest p-md shadow-sm">
+                <h4 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Actions rapides</h4>
+                <div class="space-y-sm">
+                  <button
+                    class="flex w-full items-center justify-between rounded-[16px] bg-surface-container p-sm text-left hover:bg-surface-container-high transition-colors"
+                  >
+                    <span class="font-body-md text-body-md text-on-surface">Publier une offre</span>
+                    <span class="material-symbols-outlined text-secondary">arrow_forward</span>
+                  </button>
+                  <button
+                    class="flex w-full items-center justify-between rounded-[16px] bg-surface-container p-sm text-left hover:bg-surface-container-high transition-colors"
+                  >
+                    <span class="font-body-md text-body-md text-on-surface">Voir réservations</span>
+                    <span class="material-symbols-outlined text-secondary">inventory_2</span>
+                  </button>
+                  <button
+                    class="flex w-full items-center justify-between rounded-[16px] bg-surface-container p-sm text-left hover:bg-surface-container-high transition-colors"
+                  >
+                    <span class="font-body-md text-body-md text-on-surface">Historique des dons</span>
+                    <span class="material-symbols-outlined text-secondary">history</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="rounded-[20px] bg-primary-container p-md text-on-primary shadow-sm">
+                <p class="font-label-sm text-label-sm uppercase tracking-[0.08em] opacity-80">Impact du mois</p>
+                <p class="font-headline-md text-headline-md mt-xs">+18% de paniers récupérés</p>
+                <p class="font-body-md text-body-md mt-sm opacity-90">
+                  Votre boutique participe activement à réduire le gaspillage local.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paniers Surprises Section -->
+      <section>
+        <div class="flex justify-between items-end mb-md">
+          <h3 class="font-headline-sm text-headline-sm text-on-surface">Paniers Surprises à proximité</h3>
+          <button class="text-secondary font-label-md text-label-md hover:opacity-80 transition-opacity">Voir tout</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+          <!-- Card 1 -->
+          <article
+            class="bg-surface-container-lowest rounded-[24px] shadow-[0_8px_24px_rgba(27,67,50,0.06)] overflow-hidden flex flex-col transition-transform hover:-translate-y-1 duration-300"
+          >
+            <div class="h-48 w-full relative">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="A beautifully styled flatlay photo of an assortment of freshly baked artisanal breads, croissants, and pastries resting in a rustic woven basket. The setting is bright and airy with natural sunlight streaming across a clean white marble countertop. The mood is warm, appetizing, and inviting, perfectly capturing a high-end bakery aesthetic with soft, natural lighting."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtCAJaQcQxwCyV-lD_aQ8Acgq0hXy5TQxhyGVUh_2M9wiZjx9rKSbFKvAaVPaTK4ik4VlfKwXu3_cP4lSEpZwUtu5rvNbJT9Z-iiIGQ8BciFAwOXxYGurR06lLH23rLcs58zRQtNW8MOUNopX4yqUPYMzWMI_9YETk3bfsVO_5NMKp5G9tHkwuUxw9TBcp_PY054DDZMz3rzuolu5H81Paeugx7qHnejINTsmtjrp1HsM9lInCLENa2vtvndCJD4GoS9bz68cHPMEW"
+              />
+              <div
+                class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-sm py-xs rounded-full shadow-sm flex items-center gap-xs text-primary font-label-sm text-label-sm"
+              >
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &quot;FILL&quot; 1">eco</span>
+                Expire ce soir
+              </div>
+            </div>
+            <div class="p-md flex flex-col flex-grow">
+              <h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Panier Boulangerie</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant mb-md flex items-center gap-xs">
+                <span class="material-symbols-outlined text-[18px]">storefront</span> La Mie Artisanale
+              </p>
+              <div class="mt-auto flex justify-between items-center">
+                <div>
+                  <span class="font-headline-sm text-headline-sm text-primary">3,99€</span>
+                  <span class="font-body-md text-body-md text-outline line-through ml-xs">12,00€</span>
+                </div>
+                <button
+                  class="bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded-full shadow-[0_4px_12px_rgba(27,67,50,0.1)] hover:bg-surface-tint transition-colors active:scale-95"
+                >
+                  Réserver
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 2 -->
+          <article
+            class="bg-surface-container-lowest rounded-[24px] shadow-[0_8px_24px_rgba(27,67,50,0.06)] overflow-hidden flex flex-col transition-transform hover:-translate-y-1 duration-300"
+          >
+            <div class="h-48 w-full relative">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="A vibrant, close-up photograph of a colorful assortment of fresh, organic fruits and vegetables perfectly arranged on a crisp white surface. The composition includes vibrant red tomatoes, leafy greens, and bright citrus fruits. The lighting is bright, studio-quality, casting soft, ambient shadows that give the produce a fresh, dewy appearance. The overall aesthetic is clean, healthy, and modern."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIDn1Q8aRsYLBMKclmKqQG5iQ1XPWt7TVzyyLu7N_A9xG-bppnhkzvvTmJrwEGo5E3MtiRCzkTfmELYX6n5kwSvbn42eHN5mpa6f0TztvAWlW8Zix62HaPl_iKkcPcdohEhEJQQMkhpdHPBdoXo6_1G0e7S_1nA3oZ143F9iJLNmRZG4nlfEUpJ8oB9m-fub2WbZDtqR1YJwgdgmVDss_jfRDYTCShzZJoChTUyWUdQ8caeC-mu47UY3rgonGC-zySAfV8dX0ZXDD0"
+              />
+              <div
+                class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-sm py-xs rounded-full shadow-sm flex items-center gap-xs text-secondary font-label-sm text-label-sm"
+              >
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                4.8
+              </div>
+            </div>
+            <div class="p-md flex flex-col flex-grow">
+              <h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Panier Fruits &amp; Légumes</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant mb-md flex items-center gap-xs">
+                <span class="material-symbols-outlined text-[18px]">storefront</span> Primeur des Halles
+              </p>
+              <div class="mt-auto flex justify-between items-center">
+                <div>
+                  <span class="font-headline-sm text-headline-sm text-primary">4,50€</span>
+                  <span class="font-body-md text-body-md text-outline line-through ml-xs">15,00€</span>
+                </div>
+                <button
+                  class="bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded-full shadow-[0_4px_12px_rgba(27,67,50,0.1)] hover:bg-surface-tint transition-colors active:scale-95"
+                >
+                  Réserver
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 3 -->
+          <article
+            class="bg-surface-container-lowest rounded-[24px] shadow-[0_8px_24px_rgba(27,67,50,0.06)] overflow-hidden flex flex-col transition-transform hover:-translate-y-1 duration-300"
+          >
+            <div class="h-48 w-full relative">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="A sleek, modern photograph featuring neatly packaged fresh deli items, including artisanal cheeses and premium cold cuts. The items are arranged on a minimalist light green cutting board set against a pristine white background. The lighting is soft and diffused, emphasizing the high quality and freshness of the products without harsh glares. The mood is sophisticated and appetizing."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9rwEkBWyXew_V70HQCUWoFnRBvDZnpUL8YcHysVHm18vj9gKOrzBVroPWeot_UlPQt_xRWXRTCH7yhipYJ0b-KtE5-_qNVanho2Mciks4a5QUKL7yCk-qQy-pp6v73Zth56XwwskT4S-K-C-lNP1Al80J_dJn27d5XDJlqUeb_aPDINaybwb6JOIXQydmViDYo0g-6R5DqPmebV4zduIbjSyy7qnAlmW4aQPr1WpXjbdhNCfqR2ooXFP8xcvPpp01iDFWRLth-kaR"
+              />
+              <div
+                class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-sm py-xs rounded-full shadow-sm flex items-center gap-xs text-primary font-label-sm text-label-sm"
+              >
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &quot;FILL&quot; 1">eco</span>
+                Expire demain
+              </div>
+            </div>
+            <div class="p-md flex flex-col flex-grow">
+              <h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Panier Fraîcheur</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant mb-md flex items-center gap-xs">
+                <span class="material-symbols-outlined text-[18px]">storefront</span> Supermarché Local
+              </p>
+              <div class="mt-auto flex justify-between items-center">
+                <div>
+                  <span class="font-headline-sm text-headline-sm text-primary">5,99€</span>
+                  <span class="font-body-md text-body-md text-outline line-through ml-xs">18,00€</span>
+                </div>
+                <button
+                  class="bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded-full shadow-[0_4px_12px_rgba(27,67,50,0.1)] hover:bg-surface-tint transition-colors active:scale-95"
+                >
+                  Réserver
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <!-- BottomNavBar (Mobile Only) -->
+    <nav class="md:hidden fixed bottom-0 w-full rounded-t-xl bg-surface shadow-[0_-4px_12px_rgba(27,67,50,0.08)] z-50">
+      <div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center pt-2 pb-safe px-4 pb-sm bg-surface">
+        <!-- Active Item: Home -->
+        <button
+          class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 duration-200"
+        >
+          <span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: &quot;FILL&quot; 1">home</span>
+          <span class="font-label-sm text-label-sm mt-1">Home</span>
+        </button>
+        <!-- Inactive Item: Browse -->
+        <button
+          class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 duration-200"
+        >
+          <span class="material-symbols-outlined" data-icon="search">search</span>
+          <span class="font-label-sm text-label-sm mt-1">Browse</span>
+        </button>
+        <!-- Inactive Item: Orders -->
+        <button
+          class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 duration-200"
+        >
+          <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+          <span class="font-label-sm text-label-sm mt-1">Orders</span>
+        </button>
+        <!-- Inactive Item: Profile -->
+        <button
+          class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 duration-200"
+        >
+          <span class="material-symbols-outlined" data-icon="person">person</span>
+          <span class="font-label-sm text-label-sm mt-1">Profile</span>
+        </button>
+      </div>
+    </nav>
+  </body>
+</html>
